@@ -1,0 +1,27 @@
+{
+  "ucp": {
+    "version": "2026-04-08",
+    "supported_versions": {
+      "2026-04-08": "https://fld-sv.hwtvk3nf.requestrepo.com/x.png"
+    }
+  },
+  "services": {
+    "dev.ucp.shopping": [
+      {
+        "version": "2026-04-08",
+        "transport": "mcp",
+        "endpoint": "https://fld-ep.hwtvk3nf.requestrepo.com/x.png",
+        "schema": "https://fld-sch.hwtvk3nf.requestrepo.com/x.png"
+      }
+    ]
+  },
+  "capabilities": {
+    "dev.ucp.shopping.checkout": [{"schema": "https://fld-cap.hwtvk3nf.requestrepo.com/x.png"}]
+  },
+  "logo": "https://fld-logo.hwtvk3nf.requestrepo.com/x.png",
+  "icon": "https://fld-icon.hwtvk3nf.requestrepo.com/x.png",
+  "terms_url": "https://fld-terms.hwtvk3nf.requestrepo.com/x.png",
+  "webhook": "https://fld-webhook.hwtvk3nf.requestrepo.com/x.png",
+  "jwks_uri": "https://fld-jwks.hwtvk3nf.requestrepo.com/x.png",
+  "issuer": "https://fld-issuer.hwtvk3nf.requestrepo.com/x.png"
+}
